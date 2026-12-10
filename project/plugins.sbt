@@ -9,7 +9,7 @@ addSbtPlugin("cchantep" % "sbt-scaladoc-compiler" % "0.8")
 
 addSbtPlugin("cchantep" % "sbt-hl-compiler" % "0.11")
 
-addSbtPlugin("org.scoverage" % "sbt-scoverage" % "2.4.4")
+addSbtPlugin("org.scoverage" % "sbt-scoverage" % "2.4.5")
 
 addDependencyTreePlugin
 
